@@ -1,5 +1,8 @@
 {
-  "name": "infinite-mart-ai-community",
+  "name": "infinite-mart-netlify-ai",
   "version": "1.0.0",
-  "private": true
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  }
 }
